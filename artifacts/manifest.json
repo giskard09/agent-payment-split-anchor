@@ -1,0 +1,14 @@
+{
+  "description": "Worked example: scope/execution digest split for an agent payment, both anchored separately on Base mainnet -- so the aggregate limit is checkable by a third party, not self-reported.",
+  "provenance": "Self-generated, built in response to Walter Hawkins's request on scitt@ietf.org (2026-08-14, draft-hawkins-scitt-attested-agent-payment-00). All data synthetic. NOT a real agent payment settled in production.",
+  "scope_digest": "d0900e693f7c19c088f076595b8e07952fbb98689d6284990079140cf0c52f67",
+  "execution_digest": "75310efac8e7a498e5fd292ff5131328c3d8e44c1e08617c53072f7a5c7556b0",
+  "scope_anchor_ref_bytes32": "0xd0900e693f7c19c088f076595b8e07952fbb98689d6284990079140cf0c52f67",
+  "execution_anchor_ref_bytes32": "0x75310efac8e7a498e5fd292ff5131328c3d8e44c1e08617c53072f7a5c7556b0",
+  "anchor_registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "anchor_chain": "Base mainnet (chainId 8453)",
+  "digest_construction": {
+    "scope_digest": "SHA-256(JCS({agent_id, payee, max_amount, scope_id, valid_from, valid_until}))",
+    "execution_digest": "SHA-256(JCS({amount, payee, settlement_timestamp, scope_digest}))"
+  }
+}

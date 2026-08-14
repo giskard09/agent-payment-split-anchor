@@ -1,0 +1,1 @@
+{"agent_id":"agent:demo-payments-agent@0.1.0","max_amount":"500.00","payee":"wallet:evm:0x000000000000000000000000000000000BEEF1","scope_id":"agent-payment-split-anchor:scope-conformance-demo-001","valid_from":"2026-08-14T00:00:00Z","valid_until":"2026-09-14T00:00:00Z"}

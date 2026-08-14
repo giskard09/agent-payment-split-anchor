@@ -1,0 +1,7 @@
+# never commit secrets
+*.env
+*.pass
+*.key
+
+__pycache__/
+*.pyc

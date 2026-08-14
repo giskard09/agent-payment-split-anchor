@@ -1,0 +1,11 @@
+{
+  "scope_digest": "d0900e693f7c19c088f076595b8e07952fbb98689d6284990079140cf0c52f67",
+  "scope_tx": "0xc0f15cb2d234228b476d0c1aa72b1e85a31ee9867ca834901505258acdf6c0ef",
+  "scope_block": 49980111,
+  "execution_digest": "75310efac8e7a498e5fd292ff5131328c3d8e44c1e08617c53072f7a5c7556b0",
+  "execution_tx": "0xa462d76d8118d0bc9ada5dfe19f78bbe734c390273a3e06106a5a845d675efc4",
+  "execution_block": 49980123,
+  "anchor_registry": "0x49fEcA52bC634a9Ab773226D16619deC547794aa",
+  "anchor_chain": "Base mainnet (chainId 8453)",
+  "anchored_by": "0xDcc84E9798E8eB1b1b48A31B8f35e5AA7b83DBF4"
+}
